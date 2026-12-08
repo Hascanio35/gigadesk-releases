@@ -1,7 +1,7 @@
 {
-  "version": "0.4.4",
-  "file": "gigadesk-vpn-0.4.4.bin",
-  "sha256": "261b3b572ae105b4f002aa198b4c95606b69525b91b520dc0715fb4b1397d617",
+  "version": "0.4.5",
+  "file": "gigadesk-vpn-0.4.5.bin",
+  "sha256": "277dccf3aaa029d03b4b405664ea13c8aa3a0d50da6b51dec74e5da27dc76185",
   "size": 4318720,
-  "signature": "H6I+HyvTHut1EJis3Ek/FEZabOBt8wd370tqkqIA0dPwwma8ll0BeQd/njQLln7XlMAk4pz1Ppb5NN6sz2sJBQ=="
+  "signature": "ctrw2WdHAtCjc5YFkXsK04hQ6eWisqvSF0CcJ5MiqsJqDFSkh5idcKXtpXguNRDWg7zU8/PkiCWLanMXcuzXDw=="
 }
