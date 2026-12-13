@@ -1,7 +1,7 @@
 {
-  "version": "0.1.3",
-  "file": "gigadesk-relay-x86_64-0.1.3.bin",
-  "sha256": "36bd2fbd742822a36b7950ffce060bec65dea9bf1c9d2830763c48cfc808da6c",
-  "size": 4723912,
-  "signature": "i42oTdPp0RNsKGXYgoRN9j11/BNBLtpj0TVmrEmH+tIep8/SN73zoIUHYAuraNpdDe22HZt6RPJwu/nxK6/TAA=="
+  "version": "0.1.4",
+  "file": "gigadesk-relay-x86_64-0.1.4.bin",
+  "sha256": "98818a8fe06a61b6bebe67c09144d8ae38265293fb7b1741651f4be2ef39372e",
+  "size": 4768968,
+  "signature": "wJs1YudrLguo7nQREE2/WKlOLdzBfTTYD4S3U/wjPTPKgqswlXrlr6bytF+Ml4yxVVghv5LckGQQj0h/WYs3CA=="
 }
