@@ -1,7 +1,7 @@
 {
-  "version": "0.4.15",
-  "file": "gigadesk-0.4.15.bin",
-  "sha256": "ad8bb46d5d5afeeb0f1f12b96cefba88976ca108189bb12847db16456362daa5",
-  "size": 4756480,
-  "signature": "6UZkNMSaEm2++3+eADqAWA2I4B+ZPMsz8CdQngM9gjAdFF1SkBUkRLYOIgCPo4mjercQYPCQcmvwTanQfw7+AQ=="
+  "version": "0.4.17",
+  "file": "gigadesk-0.4.17.bin",
+  "sha256": "c5667191b19b512b32314371ac222ff526aafe844170dee485bfa8c67be2f575",
+  "size": 4784128,
+  "signature": "OJ3q25lYMUAU2ZGl7H56sBaZCLCgR7Q/ffz4kfKAyqdOnssV+RWhIo2HTLhNUQoHBjwjrZBEey4hZvpcllC3DA=="
 }
