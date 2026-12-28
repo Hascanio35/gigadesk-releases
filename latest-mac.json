@@ -1,7 +1,7 @@
 {
-  "version": "0.5.2",
-  "file": "gigadesk-mac-0.5.2.bin",
-  "sha256": "6ef2ace946331ca9a2ff57d023bd2ed11297791bf17e83ac3546e1250d0b5d62",
-  "size": 5503253,
-  "signature": "EMgBa9XArolmRdtUCs/DgXoQHZ9/ws8UrsA6Tbxcf5iHEy5Y/k4ZmVBMYZyj/IQIqA6B0T8+rqro5VKdrQ3sBg=="
+  "version": "0.5.3",
+  "file": "gigadesk-mac-0.5.3.bin",
+  "sha256": "40ebb9efc7ad8e758bc39e0366a15829c6ec78ee848a890247d684501e004efc",
+  "size": 5504595,
+  "signature": "ZoFSmPLMO20dyLTtWHiLgLt7Dgi791CW3XLXadhDW4dr/tg3TW3hrHGKKmVLmv6QZDTz1g19vnKRB9NhDzZuAA=="
 }
